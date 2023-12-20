@@ -1,0 +1,1 @@
+Coveo Insight Panel Lightning Component for Chat (Live Agent)
